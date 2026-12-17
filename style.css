@@ -1,0 +1,273 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080D0B;
+    color: #E4EEEE;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+
+header {
+    background: #142B2D;
+    text-align: center;
+    padding: 30px;
+    border-bottom: 2px solid #00FFFF;
+}
+
+header h1 {
+    color: #00FFFF;
+    margin-bottom: 10px;
+}
+
+/* Asosiy joylashuv */
+
+.container {
+    display: grid;
+    grid-template-columns: 220px 1fr 250px;
+    gap: 20px;
+    padding: 25px;
+}
+
+/* Uchta bo'lim */
+
+.palette,
+.mixing,
+.history {
+    background: #142B2D;
+    padding: 20px;
+    border-radius: 12px;
+    border: 1px solid #245052;
+}
+
+h2 {
+    color: #00FFFF;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+h3 {
+    margin: 20px 0 12px;
+}
+
+/* Asosiy ranglar */
+
+.colors {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.color {
+    height: 45px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.color:hover {
+    border-color: white;
+    transform: scale(1.08);
+}
+
+/* Maxsus rang */
+
+#customColor {
+    width: 100%;
+    height: 45px;
+    cursor: pointer;
+}
+
+button {
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#addCustom,
+#mixButton,
+#clearHistory {
+    background: #00FFFF;
+    color: #080D0B;
+    border: none;
+    padding: 12px;
+    border-radius: 7px;
+    margin-top: 15px;
+}
+
+#addCustom {
+    width: 100%;
+}
+
+/* Tanlangan ranglar */
+
+#selectedColors {
+    min-height: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 15px;
+    background: #080D0B;
+    border-radius: 8px;
+}
+
+/* Aralashtirish */
+
+#mixButton {
+    width: 100%;
+    padding: 15px;
+}
+
+#result {
+    min-height: 130px;
+    background: #080D0B;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Natijalar tarixi */
+
+#historyList {
+    display: grid;
+    gap: 12px;
+}
+
+@media (max-width: 800px) {
+    .container {
+        grid-template-columns: 1fr;
+    }
+}
+/* Tanlangan ranglar */
+
+.selected-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 8px;
+    border-radius: 6px;
+    color: #FFFFFF;
+    width: 100%;
+}
+
+.selected-item span {
+    font-size: 13px;
+}
+
+.selected-item button {
+    border: none;
+    background: transparent;
+    color: white;
+    font-size: 22px;
+}
+
+/* Natijalar tarixi */
+
+.history-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #080D0B;
+    padding: 10px;
+    border-radius: 7px;
+}
+
+.history-color {
+    width: 40px;
+    height: 40px;
+    border-radius: 6px;
+}
+#undoButton {
+    width: 100%;
+    padding: 10px;
+    margin-top: 12px;
+    background: #142B2D;
+    color: #00FFFF;
+    border: 1px solid #00FFFF;
+    border-radius: 7px;
+}
+
+#undoButton:hover {
+    background: #00FFFF;
+    color: #080D0B;
+}
+
+.selected-item button {
+    border: none;
+    background: transparent;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.history-item {
+    min-height: 45px;
+}
+.colors {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px 8px;
+}
+
+.color-card {
+    text-align: center;
+}
+
+.color-card .color {
+    width: 100%;
+    height: 45px;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.color-card .color:hover {
+    border-color: white;
+    transform: scale(1.07);
+}
+
+.color-card p {
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+.color-card small {
+    display: block;
+    color: #00FFFF;
+    font-size: 10px;
+    margin-top: 3px;
+}
+.history-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.history-info strong {
+    font-size: 14px; 
+}
+
+.history-info small {
+    font-size: 11px;
+}
+.history-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.history-item button {
+    background: #080D0B;
+    color: #00FFFF;
+    border: 1px solid #00FFFF;
+    padding: 7px;
+    border-radius: 5px;
+    font-size: 11px;
+}

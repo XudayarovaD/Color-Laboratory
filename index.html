@@ -1,0 +1,133 @@
+
+    <!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Color Laboratory</title>
+
+    <link rel="stylesheet" href="style.css">
+   
+</head>
+<body>
+
+    <header>
+        <h1>COLOR LABORATORY</h1>
+        <p>Ranglarni aralashtir va yangi ranglar yarat!</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Chap tomon -->
+        <section class="palette">
+
+            <h2>Asosiy ranglar</h2>
+
+           <div class="colors">
+
+    <div class="color-card">
+        <button class="color" data-color="#FF0000" style="background:#FF0000"></button>
+        <p>Qizil</p>
+        <small>#FF0000</small>
+    </div>
+
+    <div class="color-card">
+        <button class="color" data-color="#FFA500" style="background:#FFA500"></button>
+        <p>To'q sariq</p>
+        <small>#FFA500</small>
+    </div>
+
+    <div class="color-card">
+        <button class="color" data-color="#FFFF00" style="background:#FFFF00"></button>
+        <p>Sariq</p>
+        <small>#FFFF00</small>
+    </div>
+
+    <div class="color-card">
+        <button class="color" data-color="#008000" style="background:#008000"></button>
+        <p>Yashil</p>
+        <small>#008000</small>
+    </div>
+
+    <div class="color-card">
+        <button class="color" data-color="#0000FF" style="background:#0000FF"></button>
+        <p>Ko'k</p>
+        <small>#0000FF</small>
+    </div>
+
+    <div class="color-card">
+        <button class="color" data-color="#800080" style="background:#800080"></button>
+        <p>Binafsha</p>
+        <small>#800080</small>
+    </div>
+
+    <div class="color-card">
+        <button class="color" data-color="#a52a2a" style="background:#a52a2a"></button>
+        <p>Jigarrang</p>
+        <small>#a52a2a</small>
+    </div>
+
+    <div class="color-card">
+        <button class="color" data-color="#000000" style="background:#000000"></button>
+        <p>Qora</p>
+        <small>#000000</small>
+    </div>
+
+    <div class="color-card">
+        <button class="color" data-color="#FFFFFF" style="background:#FFFFFF"></button>
+        <p>Oq</p>
+        <small>#FFFFFF</small>
+    </div>
+
+</div>
+
+            <h3>Maxsus rang</h3>
+
+            <input type="color" id="customColor" value="#00FFFF">
+
+            <button id="addCustom">Rang qo‘shish</button>
+
+        </section>
+
+
+        <!-- Markaz -->
+        <section class="mixing">
+
+            <h2>Ranglarni aralashtirish</h2>
+
+            <div id="selectedColors">
+                <p>Hozircha rang tanlanmagan</p>
+            </div>
+            <button id="undoButton">Oxirgi rangni bekor qilish</button>
+
+            <button id="mixButton">ARALASHTIRISH</button>
+
+            <h3>Natija</h3>
+
+            <div id="result">
+                <p>Natija shu yerda ko‘rinadi</p>
+            </div>
+
+        </section>
+
+
+        <!-- O‘ng tomon -->
+        <section class="history">
+
+            <h2>Natijalar tarixi</h2>
+
+            <div id="historyList">
+                <p></p>
+            </div>
+
+            <button id="clearHistory">Tarixni tozalash</button>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
